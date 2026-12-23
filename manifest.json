@@ -1,8 +1,8 @@
 {
-  "id": "workspace-appearance",
-  "title": "工作区外观",
-  "group": "外观",
-  "order": 20,
-  "description": "给侧栏每个工作区换图标、给名字加底色和文字颜色",
-  "icon": "icon.svg"
+  "id": "about",
+  "title": "关于",
+  "group": "关于",
+  "order": 900,
+  "description": "版本、数据目录与「怎么再挂一个项目」的约定",
+  "entry": "settings.js"
 }

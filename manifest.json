@@ -1,8 +1,7 @@
 {
-  "id": "about",
-  "title": "关于",
-  "group": "关于",
-  "order": 900,
-  "description": "版本、数据目录与「怎么再挂一个项目」的约定",
-  "entry": "settings.js"
+  "id": "wallpaper",
+  "title": "壁纸",
+  "group": "外观",
+  "order": 10,
+  "description": "把图片铺到 DSH 界面最底层（引用原路径，不复制文件）"
 }

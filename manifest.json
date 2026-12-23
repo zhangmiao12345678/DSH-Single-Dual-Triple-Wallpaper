@@ -1,7 +1,8 @@
 {
-  "id": "wallpaper",
-  "title": "壁纸",
+  "id": "workspace-appearance",
+  "title": "工作区外观",
   "group": "外观",
-  "order": 10,
-  "description": "把图片铺到 DSH 界面最底层（引用原路径，不复制文件）"
+  "order": 20,
+  "description": "给侧栏每个工作区换图标、给名字加底色和文字颜色",
+  "icon": "icon.svg"
 }

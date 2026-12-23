@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "Settings hub",
-    "description": "A standalone window whose home is a grid of settings tiles; each sub-project opens its own settings page inside it."
-  }
-}

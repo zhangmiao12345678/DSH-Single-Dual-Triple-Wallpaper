@@ -1,0 +1,21 @@
+{
+  "keys": [
+    "uiAlpha",
+    "maskAlpha",
+    "blur",
+    "fadeV",
+    "fadeVColor",
+    "fadeVAlpha",
+    "fadeH",
+    "fadeHColor",
+    "fadeHAlpha",
+    "mobileEnabled",
+    "autoScanOnEnter",
+    "hoverHighlight",
+    "chipBg",
+    "captionEnabled",
+    "captionColor",
+    "captionMode",
+    "textBg"
+  ]
+}

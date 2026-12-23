@@ -1,0 +1,27 @@
+{
+  "name": "dsh-settings-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 设置中心：一个独立窗口，首页是各子项目设置的图标墙；每个子项目自己实现设置页。",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "page",
+    "modules",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}
